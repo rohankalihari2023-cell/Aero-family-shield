@@ -1,14 +1,7 @@
 # 🛡️ AeroFamily — Severe Winter Smog & Clean Air AI Guardian
 
 > **A GenAI-powered clinical & environmental copilot helping families and communities navigate severe winter smog and urban air pollution with low-emission routines, indoor air quality hacks, and real-time atmospheric intelligence.**
-
-[![Python Version](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.14-blue?style=for-the-badge&logo=python)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-[![Code Quality](https://img.shields.io/badge/Code%20Quality-A%2B%20PEP8%20%7C%20Strict%20Types-brightgreen?style=for-the-badge)](#-architecture--design-patterns)
-[![Accessibility: WCAG 2.1 AAA](https://img.shields.io/badge/Accessibility-WCAG%202.1%20AAA-purple?style=for-the-badge)](https://www.w3.org/WAI/standards-guidelines/wcag/)
-[![Security: OWASP Hardened](https://img.shields.io/badge/Security-OWASP%20Hardened-red?style=for-the-badge)](https://owasp.org/)
-[![Tests](https://img.shields.io/badge/Tests-56%20Passed%20(100%25)-success?style=for-the-badge)](#-automated-testing)
+ 
 
 ---
 
